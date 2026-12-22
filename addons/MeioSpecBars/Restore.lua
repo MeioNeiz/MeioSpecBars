@@ -5,7 +5,7 @@ local _, ns = ...
 local PickupSpell = (C_Spell and C_Spell.PickupSpell) or _G.PickupSpell
 local PickupItem = (C_Item and C_Item.PickupItem) or _G.PickupItem
 local PickupBookItem = C_SpellBook and C_SpellBook.PickupSpellBookItem
-local IsPlayerSpell = _G.IsPlayerSpell or function() return false end
+local IsKnown = C_SpellBook.IsSpellKnownOrInSpellBook
 local ES = C_EquipmentSet
 
 local function CursorBusy() return GetCursorInfo() ~= nil end
@@ -23,8 +23,8 @@ end
 -- back as itself while it is still known.
 local function SpellFor(e)
   local k = e.name and ns.Known()[e.name]
-  if k and (e.top or not IsPlayerSpell(e.id)) then return k.id, k end
-  if IsPlayerSpell(e.id) or k then return e.id end
+  if k and (e.top or not IsKnown(e.id)) then return k.id, k end
+  if IsKnown(e.id) or k then return e.id end
 end
 
 function ns.CanPlace(e)
