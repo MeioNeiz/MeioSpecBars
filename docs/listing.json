@@ -1,0 +1,21 @@
+{
+  "title": "Meio Spec Bars",
+  "summary": "Puts your action bars back when dual spec empties them. A saved copy for each spec.",
+  "cfCategory": "Action Bars",
+  "cfExtra": [],
+  "wagoCategories": [
+    "Action Bars"
+  ],
+  "gallery": [
+    {
+      "file": "before-after.png",
+      "title": "Before and after",
+      "description": "Two action bars emptied after a login, then the same bars with every spell put back"
+    },
+    {
+      "file": "ask.png",
+      "title": "It asks first",
+      "description": "The question when saved buttons are empty: restore them or keep them empty"
+    }
+  ]
+}

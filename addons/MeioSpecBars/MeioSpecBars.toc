@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: MeioSpecBars
+## Notes: Keeps your action bars for each spec and puts them back when Forever's dual spec bug empties them. Optional gear set per spec. /specbars
+## Version: 0.1.0
+## Author: MeioNeiz
+## X-License: MIT
+## X-Website: https://github.com/MeioNeiz/MeioSpecBars
+## Category: Meio
+## IconTexture: Interface\Icons\Ability_Marksmanship
+## AddonCompartmentFunc: MeioSpecBars_OnAddonCompartmentClick
+## SavedVariables: MeioSpecBarsDB
+## SavedVariablesPerCharacter: MeioSpecBarsCharDB
+
+Core.lua
+Restore.lua
+Settings.lua
